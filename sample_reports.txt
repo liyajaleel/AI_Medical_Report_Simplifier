@@ -1,0 +1,5 @@
+Patient presents with dyspnea and tachycardia. ECG shows abnormal ST elevation.
+
+Patient diagnosed with hypertension and elevated cholesterol levels.
+
+Patient shows signs of myocardial infarction with elevated troponin levels.
